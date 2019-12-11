@@ -2,7 +2,7 @@ GIT on pycharm
 
 1) 일단 첫번째 컴퓨터에서 pyCharm에서 모든 프로그램 작업을 마친 후 git, github setting을 다 끝낸 후 
 
-2) VCS(top 메뉴) -> GIT->Share Project on GitHub 을 통해 모든걸 git에 올린다.
+2) VCS(top 메뉴) -> Import into Version Control->Share Project on GitHub 을 통해 모든걸 git에 올린다.
 [https://www.youtube.com/watch?v=9tGb9FK6zVM](https://www.youtube.com/watch?v=9tGb9FK6zVM)
 
 3) 두번째 컴에서는 git, github setting을 다 끝낸 후, 일단 새로운 프로젝트를 만들때 git에서 미리 올린 repository를 받는다. 
